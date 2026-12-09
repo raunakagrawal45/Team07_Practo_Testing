@@ -1,0 +1,44 @@
+{
+  "baseUrl": "https://www.practo.com",
+  "surgeriesPath": "/care",
+  "staticTreatments": [
+    "Piles",
+    "Varicose Veins",
+    "Hernia"
+  ],
+  "dataDrivenTreatments": [
+    {
+      "testCaseId": "TC_Surgery_04_04",
+      "treatment": "Lasik",
+      "expectedHeadingKeyword": "Lasik"
+    },
+    {
+      "testCaseId": "TC_Surgery_04_04",
+      "treatment": "Cataract",
+      "expectedHeadingKeyword": "Cataract"
+    },
+    {
+      "testCaseId": "TC_Surgery_04_04",
+      "treatment": "Kidney Stone",
+      "expectedHeadingKeyword": "Kidney Stone"
+    },
+    {
+      "testCaseId": "TC_Surgery_04_04",
+      "treatment": "Gallstone",
+      "expectedHeadingKeyword": "Gallstone"
+    }
+  ],
+  "negativeTestData": {
+    "shortPhone": "12345",
+    "expectedPhoneError": "Invalid Phone Number",
+    "validDummyName": "Sejal Test",
+    "validDummyCity": "Pune"
+  },
+  "whatsappSupport": {
+    "allowedHosts": [
+      "wa.me",
+      "api.whatsapp.com",
+      "whatsapp:"
+    ]
+  }
+}
