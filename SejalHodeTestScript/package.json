@@ -1,0 +1,28 @@
+{
+  "name": "practo-surgery-automation",
+  "version": "1.0.0",
+  "description": "Playwright + Cucumber + POM (BDD & TDD) automation suite for Practo Surgeries TS_Surgery_04",
+  "main": "index.js",
+  "scripts": {
+    "test:tdd": "npx playwright test",
+    "test:bdd": "npx cucumber-js",
+    "test:all": "npm run test:tdd && npm run test:bdd",
+    "report:tdd": "npx playwright show-report reports/playwright-report"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "pom",
+    "bdd",
+    "tdd",
+    "practo",
+    "TS_Surgery_04"
+  ],
+  "author": "Sejal",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.59.0"
+  }
+}
