@@ -1,10 +1,10 @@
 const { When, Then } = require('@cucumber/cucumber');
 const { expect } = require('@playwright/test');
+const { HomePage } = require('../../tests/PageObjects/HomePage');
 
 When('I navigate to {string}', async function (targetUrl) {
-  this.navigationResponse = await this.page.goto(targetUrl, {
-    waitUntil: 'domcontentloaded',
-  });
+  const homePage = new HomePage(this.page);
+  this.navigationResponse = await homePage.navigateTo(targetUrl);
 });
 
 Then(

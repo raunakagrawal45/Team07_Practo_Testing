@@ -1,0 +1,6 @@
+testCaseId,treatment,patientName,mobileNumber,city,expectedOutcome
+TC_Surgery_02,Piles,Sejal Patil,9876543210,Pune,ModalContextAndFormReady
+TC_Surgery_02,Lasik,Rohan Verma,9876543211,Mumbai,ModalContextAndFormReady
+TC_Surgery_02,Cataract,Ananya Rao,9876543212,Bangalore,ModalContextAndFormReady
+TC_Surgery_02,Kidney Stone,Vikram Joshi,9876543213,Delhi NCR,ModalContextAndFormReady
+TC_Surgery_02,Gallstone,Sneha Kulkarni,9876543214,Pune,ModalContextAndFormReady

@@ -1,0 +1,27 @@
+{
+  "name": "snehasabdetestscript",
+  "version": "1.0.0",
+  "description": "Practo Health Articles (TS_Articles_04) automation using Playwright, Cucumber BDD, TDD, and Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:tdd && npm run test:bdd",
+    "test:tdd": "playwright test",
+    "test:bdd": "cucumber-js",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "tdd",
+    "pom"
+  ],
+  "author": "Sneha Sabde",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}

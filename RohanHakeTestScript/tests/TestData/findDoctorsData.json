@@ -1,0 +1,27 @@
+{
+  "staticSearch": {
+    "location": "Pune",
+    "specialization": "Dentist"
+  },
+  "parameterizedSearches": [
+    { "location": "Mumbai", "specialization": "Cardiologist" },
+    { "location": "Pune", "specialization": "Dentist" },
+    { "location": "Bangalore", "specialization": "Dermatologist" },
+    { "location": "Delhi", "specialization": "Pediatrician" },
+    { "location": "Hyderabad", "specialization": "Neurologist" }
+  ],
+  "positiveSearch": {
+    "location": "Pune",
+    "specialization": "Dentist",
+    "expectedHeader": "Dentists available in Pune"
+  },
+  "negativeCity": {
+    "input": "Bengaluru",
+    "excludedSuggestion": "Bangalore"
+  },
+  "bddDatasets": [
+    { "location": "Hyderabad", "specialization": "Neurologist" },
+    { "location": "Chennai", "specialization": "Dentist" },
+    { "location": "Mumbai", "specialization": "Cardiologist" }
+  ]
+}
