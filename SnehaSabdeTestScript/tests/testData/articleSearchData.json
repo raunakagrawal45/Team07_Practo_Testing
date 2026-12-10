@@ -1,0 +1,30 @@
+{
+  "homeSearchTopic": "hair",
+  "staticTopics": [
+    "diabetes",
+    "nutrition",
+    "exercise"
+  ],
+  "dataDrivenKeywords": [
+    { "keyword": "diet", "expectedSlug": "diet" },
+    { "keyword": "sleep", "expectedSlug": "sleep" },
+    { "keyword": "dental health", "expectedSlug": "dental-health" }
+  ],
+  "caseVariants": [
+    { "input": "Diabetes", "expectedSlug": "diabetes" },
+    { "input": "DIABETES", "expectedSlug": "diabetes" }
+  ],
+  "replacementFlow": {
+    "initialTopic": "diabetes",
+    "replacementTopic": "exercise"
+  },
+  "recoveryFlow": {
+    "unmatchedKeyword": "zzqv_no_article_7291",
+    "recoveryTopic": "nutrition"
+  },
+  "negativeInputs": {
+    "unmatchedKeyword": "zzqv_no_article_7291",
+    "emptyKeyword": "",
+    "whitespaceKeyword": "   "
+  }
+}
