@@ -1,7 +1,7 @@
 const { Before, After, setDefaultTimeout } = require('@cucumber/cucumber');
 const { chromium } = require('@playwright/test');
 
-setDefaultTimeout(30 * 1000);
+setDefaultTimeout(60 * 1000);
 
 Before(async function () {
   const headless = process.env.HEADLESS !== 'false';

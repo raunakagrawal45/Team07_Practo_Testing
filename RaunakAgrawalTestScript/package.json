@@ -1,11 +1,16 @@
 {
-  "name": "rohanhaketestscript",
+  "name": "raunakagrawaltestscript",
   "version": "1.0.0",
-  "description": "",
+  "description": "Playwright and Cucumber automation for TS_Lab_03",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:cucumber": "npx cucumber-js --tags \"not @known-defect\"",
+    "test:cucumber:all": "npx cucumber-js",
+    "test:playwright": "npx playwright test --grep-invert \"@known-defect\"",
+    "test:playwright:all": "npx playwright test"
+  },
   "keywords": [],
-  "author": "",
+  "author": "Raunak Agrawal",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
